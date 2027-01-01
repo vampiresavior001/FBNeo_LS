@@ -35,7 +35,9 @@ If that works, use one of these for everyday use:
 | `disable_autostart.bat` | Stop starting automatically |
 
 - Only one copy runs at a time. Starting it again does nothing.
-- `enable_autostart.bat` puts a shortcut in your Startup folder (no admin rights needed). Running it more than once is safe. If you move the folder, run it again.
+- `enable_autostart.bat` adds a task named `FBNeo_LS` to Task Scheduler (you do not need to run it as administrator). Running it more than once is safe. If you move the folder, run it again.
+- A task is used because programs that replace the Explorer shell may not run the Startup folder. The task is not listed in Task Manager's **Startup apps**; use `disable_autostart.bat` to turn it off.
+- **Updating from 1.0.x:** run `enable_autostart.bat` once again. It registers the task and removes the old Startup shortcut. If you keep more than one copy of FBNeo_LS, run it in the copy you use, and do not use the autostart files of older copies (they do not know about the task).
 
 ## Settings
 
